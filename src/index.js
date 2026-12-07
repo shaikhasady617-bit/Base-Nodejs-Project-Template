@@ -9,5 +9,5 @@ app.use('/api',apiRoutes);
 
 app.listen(serverConfig.envConfig.PORT, () => {
     console.log(`Server is running on port ${serverConfig.envConfig.PORT}`);
-    serverConfig.logger.info(`Server is running on port ${serverConfig.envConfig.PORT}`);
+    
 });
